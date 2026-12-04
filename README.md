@@ -1,8 +1,8 @@
 # Your Wrapped 2026 🎁
 
-**Spotify Wrapped, but for your work year.**
+**My vibe coded Wrapped 2026, built for marketers, creators, devs and sales.**
 
-A free generator that turns your year at work into a share-ready card, built for the people who were making their Wrapped slides by hand one at a time.
+Spotify Wrapped, but for your work year. A free generator that turns your year at work into a share-ready card, built for everyone who was making their Wrapped slides by hand one at a time.
 
 🔗 **Live:** [yourwrapped2026.pages.dev](https://yourwrapped2026.pages.dev)
 No sign-up needed. Takes a couple of minutes.
@@ -26,7 +26,7 @@ No sign-up needed. Takes a couple of minutes.
 1. Pick your edition
 2. Add your numbers: top channels, wins, your best moment of the year and one word for next year
 3. Download your card as a story, a feed post or a PDF
-4. Post it with **#YourWrapped2026** and tag **Rockatoo**
+4. Post it with **#YourWrapped2026**
 
 <p align="center">
   <img src="card-example.png" alt="Example card: Vidhya's Wrapped, Marketers edition" width="720">
@@ -52,4 +52,3 @@ I'm a growth and performance marketer, not a developer. I vibe coded this with C
 ## Credits
 
 Built by [Vidhya Ganapathy](https://www.linkedin.com/in/vidhya-ganapathy), Growth & Performance Marketing Strategist.
-Presented by [Rockatoo](https://www.linkedin.com/company/rockatoo/).
